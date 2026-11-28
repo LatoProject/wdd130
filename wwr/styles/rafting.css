@@ -363,11 +363,6 @@ footer {
     text-align: center;
 }
 
-.employee-grid {
-    display: flex;
-    justify-content: space-around;
-}
-
 .employee-card {
     width: 30%;
 }
