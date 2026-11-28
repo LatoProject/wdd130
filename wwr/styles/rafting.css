@@ -396,3 +396,8 @@ iframe {
     height: 400%;
     border: 0;
 }
+
+iframe {
+    border: 0;
+    width: 100%;
+}
