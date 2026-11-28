@@ -241,11 +241,17 @@ footer {
 }
 
 .main-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: start;
     gap: 20px;
 
+}
+
+.company-info,
+.map-section,
+.form-section {
+    width: 100%;
 }
 
 .map-section {
@@ -255,10 +261,9 @@ footer {
 }
 
 .map-section iframe {
-    display: block;
     width: 100%;
-    height: 100%;
-    border: none;
+    height: 300%;
+    border: 0;
 
 }
 
@@ -402,4 +407,10 @@ iframe {
     width: 100%;
     height: 100%;
     border: none;
+}
+
+.team-section {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
 }
