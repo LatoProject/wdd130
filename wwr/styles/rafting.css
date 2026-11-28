@@ -408,12 +408,6 @@ iframe {
     border: 0;
 }
 
-iframe {
-    width: 100%;
-    height: 350px;
-    border: none;
-}
-
 .team-section {
     display: flex;
     justify-content: center;
