@@ -45,6 +45,7 @@ article {
 
 .hero {
     position: relative;
+    width: 100%;
     height: 400px;
     overflow: hidden;
     margin-bottom: 50px;
@@ -54,6 +55,7 @@ article {
     display: block;
     width: 100%;
     height: auto;
+    object-fit: cover;
 }
 
 h1 {
@@ -431,4 +433,68 @@ iframe {
 .form-section {
     flex: 1;
     width: 100%;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.home-grid figure {
+    margin: 0;
+    padding: 10px;
+    background-color: #fcfcfc;
+    border: 2px solid #dcdcdc;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0, 0.1);
+}
+
+.home-grid figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.home-grid figcaption {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.home-text {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.1rem;
+}
+
+.newsletter {
+    text-align: center;
+    padding: 20px;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.newsletter label {
+    margin-top: 5px;
+
+}
+
+.newsletter input {
+    padding: 5px;
+
+}
+
+.newsletter button {
+    padding: 5px 15px;
+    cursor: pointer;
 }
