@@ -52,20 +52,43 @@
 
 
         <section class="newsletter">
-            <div class="contact-container">
-                <form action="" class="contact-left">
-                    <div class="contact-left-title">
-                        <h2>Join Us</h2>
-                        <hr>
+            <form action="" class="contact-left">
+                <div class="contact-left-title">
+                    <h2>Join Us</h2>
+                    <hr>
+                </div>
 
+                <label for="fullname">Your Name</label>
+                <input type="text" name="name" id="fullname" placeholder="Your name" class="contact-inputs" required>
+
+                <div style="margin-top: 15px; margin-bottom: 15px; display: flex; align-items: center; gap: 5px; color: #4a5d4e;">
+                    <input type="checkbox" name="newsletter" id="newsletter" required>
+                    <label for="newsletter" style="font-size: 14px; cursor: pointer;">Subscribe to our newsletter</label>
+                </div>
+
+                <p style="color: #4a5d4e; margin-bottom: 5px; font-size: 14px;">Select your experience level:</p>
+                <div style="display: flex; gap: 15px; margin-bottom: 15px; color: #4a5d4e; font-size: 14px;">
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <input type="radio" name="level" id="beginner" value="beginner" required>
+                        <label for="beginner" style="cursor: pointer;">Beginner</label>
                     </div>
-                    <input type="text" name="name" placeholder="Your name" class="contact-inputs" required>
-                    <input type="email" name="email" placeholder="Your email" class="contact-inputs">
-                    <textarea name="message" placeholder="Your message" class="contact-inputs" required></textarea>
-                    <button type="submit">Submit<img src="images/arrow.webp" alt="arrow button"></button>
-                </form>
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <input type="radio" name="level" id="intermediate" value="intermediate">
+                        <label for="intermediate" style="cursor: pointer;">Intermediate</label>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <input type="radio" name="level" id="advanced" value="advanced">
+                        <label for="advanced" style="cursor: pointer;">Advanced</label>
+                    </div>
+                </div>
 
-            </div>
+                <label for="useremail">Your Email</label>
+                <input type="email" name="email" id="useremail" placeholder="Your email" class="contact-inputs" required>
+                <label for="usermessage">Your Message</label>
+                <textarea name="message" id="usermessage" placeholder="Your message" class="contact-inputs" required></textarea>
+                <button type="submit">Book Your Adventure</button>
+
+            </form>
         </section>
 
         <section class="cta-section">
