@@ -337,7 +337,6 @@ footer {
 }
 
 .radio-option {
-    display: flex;
     align-items: center;
     font-size: 14px;
     cursor: pointer;
@@ -361,9 +360,7 @@ footer {
 
 .submit-btn {
     display: flex;
-    align-items: center;
     justify-content: center;
-    /* Santre yo orizontalman */
     gap: 10px;
     background-color: #0d5c2e;
     color: white;
@@ -759,7 +756,6 @@ footer p {
     cursor: pointer;
 }
 
-/* Stil pou Radio Buttons yo */
 .radio-wrapper {
     margin-bottom: 15px;
     font-family: sans-serif;
@@ -773,14 +769,12 @@ footer p {
 }
 
 .radio-group {
-    display: flex;
     gap: 15px;
     padding-left: 5px;
 }
 
 .radio-option {
-    display: flex;
-    align-items: center;
+
     gap: 5px;
 }
 
@@ -792,7 +786,6 @@ footer p {
 
 .submit-btn {
     display: flex;
-    align-items: center;
     justify-content: center;
     gap: 10px;
 
