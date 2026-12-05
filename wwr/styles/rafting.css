@@ -615,7 +615,7 @@ footer p {
 .socialmedia img {
     width: 30px;
     height: auto;
-    transition: transform o.2s;
+    transition: transform;
 }
 
 .hero-section {
