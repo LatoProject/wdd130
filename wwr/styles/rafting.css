@@ -93,6 +93,11 @@ nav.socialmedia {
     align-items: center;
     margin-top: 20px;
     margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    justify-content: flex-end;
+
 }
 
 nav.socialmedia img {
@@ -102,14 +107,6 @@ nav.socialmedia img {
     object-fit: cover;
     display: block;
     transition: transform 0.2s ease-in-out;
-}
-
-.socialmedia {
-    display: flex;
-    gap: 10px;
-    flex: 1;
-    justify-content: flex-end;
-
 }
 
 nav.socialmedia img:hover {
