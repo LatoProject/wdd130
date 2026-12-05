@@ -89,7 +89,6 @@ h1 {
 
 nav.socialmedia {
     flex-direction: row;
-    justify-content: center;
     align-items: center;
     margin-top: 20px;
     margin-bottom: 20px;
@@ -356,9 +355,8 @@ footer {
 }
 
 .submit-btn {
-    display: flex;
+
     justify-content: center;
-    gap: 10px;
     background-color: #0d5c2e;
     color: white;
     border: none;
