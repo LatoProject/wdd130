@@ -664,7 +664,7 @@ footer p {
 
 .rafting-table tr {
     background-color: rgba(0, 0, 0, 0.03);
-    transition: background-color o.3s ease;
+
 }
 
 .rafting-table tbody tr:hover {
