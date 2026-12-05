@@ -100,7 +100,6 @@ nav.socialmedia {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 15px;
     margin-top: 20px;
     margin-bottom: 20px;
 }
@@ -248,7 +247,6 @@ header nav a:hover {
 
 footer {
     text-align: center;
-    padding: 20px;
     margin-top: 20px;
 
 }
@@ -499,7 +497,8 @@ iframe {
     font-size: 1.1rem;
 }
 
-.newsletter {
+.newsletter,
+footer {
     text-align: center;
     padding: 20px;
 }
